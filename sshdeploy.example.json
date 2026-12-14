@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "example-vps": {
+      "host": "your-server-ip-or-hostname",
+      "port": 22,
+      "username": "your-ssh-username",
+      "privateKeyPath": "%USERPROFILE%\\.ssh\\your-private-key"
+    }
+  }
+}
